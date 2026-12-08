@@ -1,0 +1,9 @@
+{
+  "name": "kelesync",
+  "version": "0.0.1",
+  "description": "Zero-dependency Node.js HTTP and stream framework",
+  "type": "module",
+  "main": "index.js",
+  "keywords": ["node", "http", "framework", "streams", "kelesync"],
+  "license": "MIT"
+}
